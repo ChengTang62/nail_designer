@@ -1,0 +1,12 @@
+{
+  "version": "ncdf-0.1",
+  "meta": { "app": "NailCanvas", "createdAt": "2025-10-13T00:00:00Z", "units": "pct" },
+  "fingers": [
+    { "id":"thumb","shape":"oval","baseColor":"nude","texture":"matte","pattern":"none","decorations":[] },
+    { "id":"index","shape":"oval","baseColor":"nude","texture":"matte","pattern":"none","decorations":[] },
+    { "id":"middle","shape":"oval","baseColor":"nude","texture":"matte","pattern":"none","decorations":[] },
+    { "id":"ring","shape":"oval","baseColor":"nude","texture":"matte","pattern":"none",
+      "decorations":[ { "id":"d1","kind":"flower","x":50,"y":35,"scale":1,"rot":0 } ] },
+    { "id":"pinky","shape":"oval","baseColor":"nude","texture":"matte","pattern":"none","decorations":[] }
+  ]
+}

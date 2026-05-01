@@ -1,0 +1,12 @@
+{
+  "version": "ncdf-0.1",
+  "meta": { "app": "NailCanvas", "createdAt": "2025-10-13T00:00:00Z", "units": "pct" },
+  "fingers": [
+    { "id":"thumb","shape":"square","baseColor":"nude","texture":"matte","pattern":"stripes","decorations":[] },
+    { "id":"index","shape":"square","baseColor":"nude","texture":"matte","pattern":"stripes",
+      "decorations":[ { "id":"g1","kind":"gem","x":52,"y":40,"scale":1,"rot":0 } ] },
+    { "id":"middle","shape":"square","baseColor":"nude","texture":"matte","pattern":"stripes","decorations":[] },
+    { "id":"ring","shape":"square","baseColor":"nude","texture":"matte","pattern":"stripes","decorations":[] },
+    { "id":"pinky","shape":"square","baseColor":"nude","texture":"matte","pattern":"stripes","decorations":[] }
+  ]
+}

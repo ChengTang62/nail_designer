@@ -1,0 +1,11 @@
+{
+  "version": "ncdf-0.1",
+  "meta": { "app": "NailCanvas", "createdAt": "2025-10-13T00:00:00Z", "units": "pct" },
+  "fingers": [
+    { "id":"thumb","shape":"oval","baseColor":"milk","texture":"pearl","pattern":"dots","decorations":[] },
+    { "id":"index","shape":"oval","baseColor":"milk","texture":"pearl","pattern":"dots","decorations":[] },
+    { "id":"middle","shape":"oval","baseColor":"milk","texture":"pearl","pattern":"dots","decorations":[] },
+    { "id":"ring","shape":"oval","baseColor":"milk","texture":"pearl","pattern":"dots","decorations":[] },
+    { "id":"pinky","shape":"oval","baseColor":"milk","texture":"pearl","pattern":"dots","decorations":[] }
+  ]
+}
